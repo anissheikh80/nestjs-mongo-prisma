@@ -3,6 +3,9 @@
 /node_modules
 /build
 
+# Prisma (prisma-client generator: ESM TS + query engine binary)
+/generated/prisma
+
 # Logs
 logs
 *.log
